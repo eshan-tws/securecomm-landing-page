@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SecureComm landing page v2</title>
+<title>SecureComm landing page</title>
 <meta name="claude:search" content="Product landing page for SecureComm, an encrypted messaging and file sharing app for firms that handle confidential client matters. Visitors read the features, try demos of redaction, message retention and legal hold, filter a sample audit trail, and find how to book a demo. Off-white and near-black, with serif headlines and a mock-up of the app. Also a marketing site or product homepage.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
 <style>
@@ -30,7 +30,7 @@ nav{max-width:1240px;margin:auto;display:flex;align-items:center;gap:24px}
 nav>a:first-child{font-size:20px;font-weight:600;display:flex;align-items:center;gap:10px;text-decoration:none}nav svg{width:32px;height:32px}
 #links{display:flex;gap:4px;margin:0 auto}#links a{text-decoration:none;padding:10px 13px;border-radius:6px;font-size:16px;font-weight:500;color:var(--dim)}
 #links a:hover{color:var(--ink);background:var(--soft)}#links a[aria-current]{color:var(--ink);background:#eae9e5}
-#menu,#links .sm{display:none}
+#menu,#links .sm,#links .ic,#dock{display:none}
 .hero{padding-top:clamp(40px,6vw,80px)}.hero p{font-size:19px;color:var(--dim)}.cta{display:flex;flex-wrap:wrap;gap:12px}
 
 .app{color-scheme:light;background:#fbfaf8;color:#1e1d1b;border-radius:10px;overflow:hidden;box-shadow:0 0 0 1px #dddbd5,0 28px 60px #1e1d1b2e;font-size:14px;line-height:1.4}
@@ -76,8 +76,11 @@ dl{margin:0;display:grid;gap:18px}dt{font-weight:600}dd{margin:2px 0 0;color:var
 details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:18px 0;font-weight:600;font-size:18px}details p{padding-bottom:20px;color:var(--dim)}
 footer{padding:28px max(5vw,16px);font-size:15px;color:var(--dim)}footer .in{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
 @media(max-width:960px){.two,.flip{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:1fr 1fr}}
-@media(max-width:1020px){nav{flex-wrap:wrap;gap:10px}nav>a:first-child{margin-right:auto}#menu{display:inline-flex}#links{display:none;order:9;width:100%;flex-direction:column}#links.open{display:flex}}
-@media(max-width:520px){nav>.btn{display:none}#links .sm{display:block;color:var(--ink);font-weight:600}}
+@media(max-width:1020px){nav{flex-wrap:wrap;gap:10px}nav>a:first-child{margin-right:auto}#menu{display:inline-flex}#links{display:none;order:9;width:100%;flex-direction:column}#links.open{display:flex}
+#menu{width:44px;padding:0;justify-content:center;border-color:var(--line)}#menu .ic{width:22px;height:22px}#menu path{transform-origin:12px 12px;transition:transform .25s}#menu[aria-expanded=true] path:first-child{transform:translateY(4px) rotate(45deg)}#menu[aria-expanded=true] path:last-child{transform:translateY(-4px) rotate(-45deg)}
+#links{position:absolute;left:0;top:100%;margin:0;padding:8px max(5vw,16px) 24px;gap:0;background:var(--bg);border-bottom:1px solid var(--line)}
+#links a{display:flex;align-items:center;gap:16px;min-height:56px;padding:0 4px;border-radius:0;border-bottom:1px solid var(--line);font-size:18px;color:var(--ink)}#links a[aria-current]{background:none;font-weight:600}#links .ic{display:block;width:20px;height:20px;color:var(--dim)}}
+@media(max-width:520px){nav>.btn{display:none}#links .sm{display:flex;justify-content:center;margin-top:24px;border:0;border-radius:6px;background:var(--ink);color:var(--bg);font-weight:600}}
 @media(max-width:680px){.three,.split{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}.side{display:none}}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.stack td:first-child{color:var(--dim)}.stack td:nth-child(2){font-weight:600}}
 @media(max-width:460px){.steps{grid-template-columns:minmax(0,1fr)}}
@@ -117,6 +120,33 @@ details[open] p{animation:fade .3s ease-out}
 @keyframes drop{0%,100%{transform:none}45%{transform:translateY(7px)}}
 @keyframes look{0%,100%{transform:none}25%{transform:translate(-5px,-3px)}50%{transform:translate(5px,-3px)}75%{transform:translate(3px,4px)}}
 @keyframes strike{0%{transform:none}45%{transform:rotate(-32deg)}75%{transform:rotate(6deg)}100%{transform:none}}
+/* Phones */
+@media(max-width:960px){.flip .txt{order:-1}}
+@media(max-width:680px){
+html{scroll-padding:64px 0 84px}html.held{overflow:hidden}
+body{font-size:16px}.band{padding-block:56px}.top{padding-block:10px}
+#links{height:calc(100vh - 65px);height:calc(100dvh - 65px);overflow:auto}
+h1{font-size:clamp(33px,10.4vw,42px)}h2{font-size:clamp(29px,8.3vw,34px);line-height:1.1}h3{font-size:17px}
+.hero{padding-top:36px}.hero p{font-size:17px}.hero .two{gap:32px}.cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}.cta .btn{justify-content:center;text-align:center;padding-inline:6px;min-height:50px;font-size:clamp(14.5px,4.4vw,16px)}
+.cards{gap:0;margin-top:24px;background:#fff;border:1px solid var(--line);border-radius:12px}.deep .cards{background:#2a2926;border-color:#ffffff2e}
+.cards>div,.deep .cards>div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 16px;padding:18px 16px;background:none;border:0;border-radius:0}.cards>div+div{border-top:1px solid var(--line)}.deep .cards>div+div{border-top:1px solid #ffffff2e}
+.cards .tile{grid-row:1/3;margin:2px 0 0}.cards h3{margin-bottom:2px}.cards h3,.cards p{grid-column:2}.cards p{font-size:15px;line-height:1.5}
+.panel>div{padding:16px;gap:0 14px}.panel dd{font-size:15px;line-height:1.5}.split{gap:32px;margin-top:24px}.split h3{font-size:18px}
+.page{padding:22px 16px;gap:12px;font-size:16px;line-height:1.9}.page h3{font-size:22px}.rows>div{grid-template-columns:114px minmax(0,1fr);align-items:center;gap:6px;padding:4px 0;line-height:1.5}.rows span:first-child{font-size:15px}.rows .r{text-align:left;padding:8px}.doc header{padding:12px 16px}.wm{grid-template-columns:repeat(2,1fr);opacity:.22}
+#matters .txt>div{width:100%}#keep{display:grid;grid-template-columns:repeat(12,minmax(0,1fr))}#keep button{grid-column:span 3;justify-content:center;padding:8px 2px}#keep button:nth-child(n+5){grid-column:span 4}
+.matter{border-radius:12px;background:#fff}.matter>div:not(#msg){flex-wrap:nowrap;padding:16px}.matter>div>span{flex:1}.matter button{flex:none;padding-inline:14px;font-size:15px}
+#feed{padding:4px 16px;min-height:0}#feed li>span{grid-column:1/-1}#feed small{grid-row:1;grid-column:2}#msg{padding:14px 16px}
+.logbar{margin-top:20px}#kinds{display:grid;grid-template-columns:.7fr 1fr 1.1fr 1.1fr 1.2fr;gap:6px;width:100%}#kinds button{justify-content:center;padding:8px 0}
+.box{padding:0 16px;border-radius:12px}.stack thead{display:none}.box .stack tr{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 8px;padding:14px 0;border-bottom:1px solid var(--line)}.box .stack tr:last-child{border:0}
+.box .stack td{border:0;padding:0;font-size:15px;line-height:1.45;color:var(--dim)}.box .stack td:nth-child(1){grid-area:1/3;font-size:14px;white-space:nowrap;padding-top:1px}.box .stack td:nth-child(2){grid-area:1/1/2/3;color:var(--ink);font-size:16px}.box .stack td:nth-child(3){grid-area:2/1;padding-left:28px}.box .stack td:nth-child(3)::after{content:","}.box .stack td:nth-child(4){grid-area:2/2/3/4}
+#all{width:100%;justify-content:center;min-height:50px}
+.steps{grid-template-columns:minmax(0,1fr);gap:0;margin-top:24px}.steps li,.steps li:last-child{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 16px;background:none;color:inherit;padding:0 0 28px}.steps li:last-child{padding:0}.steps li:last-child p,.steps p{color:var(--dim);font-size:15px}
+.steps .step{grid-row:1/3;width:44px;height:44px;padding:12px;margin:0;border-radius:50%;background:var(--ink);color:var(--bg);z-index:1}.steps li:not(:last-child)::before{content:"";position:absolute;left:21px;top:44px;bottom:0;width:2px;background:var(--line)}.steps h3{margin:0;padding-top:2px}.steps h3,.steps p{grid-column:2}
+#faq .two{gap:16px}summary{display:flex;justify-content:space-between;align-items:center;gap:16px;list-style:none;font-size:17px;line-height:1.35}summary::-webkit-details-marker{display:none}summary::after{content:"";flex:none;width:9px;height:9px;margin:-4px 5px 0 0;border:solid var(--dim);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s}details[open] summary::after{transform:translateY(4px) rotate(225deg)}
+#demo .btn{width:100%;justify-content:center;min-height:50px}#demo .two{gap:20px}
+#dock{display:block;position:fixed;inset:auto 0 0;z-index:9;padding:10px max(5vw,16px) calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility .3s}#dock.up{transform:none;visibility:visible}#dock .btn{width:100%;justify-content:center;min-height:50px}
+}
+@media(prefers-reduced-motion:reduce){#dock,#menu path,summary::after{transition:none!important}}
 </style>
 </head>
 <body>
@@ -144,13 +174,14 @@ details[open] p{animation:fade .3s ease-out}
 <symbol id="stamp" viewBox="0 0 24 24"><path pathLength="1" d="M5 22h14M19.27 13.73A2.5 2.5 0 0 0 17.5 13h-11A2.5 2.5 0 0 0 4 15.5V17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-1.5c0-.66-.26-1.3-.73-1.77ZM14 13V8.5C14 7 15 7 15 5a3 3 0 0 0-3-3c-1.66 0-3 1-3 3s1 2 1 3.5V13"/></symbol>
 <symbol id="redact" viewBox="0 0 24 24"><path pathLength="1" d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path pathLength="1" d="M7 12h10" stroke-width="5" stroke-linecap="butt"/></symbol>
 <symbol id="file" viewBox="0 0 24 24"><path pathLength="1" d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5ZM14 2v6h6M8 13h8M8 17h8"/></symbol>
+<symbol id="ask" viewBox="0 0 24 24"><circle pathLength="1" cx="12" cy="12" r="10"/><path pathLength="1" d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3M12 17h.01"/></symbol>
 <symbol id="mail" viewBox="0 0 24 24"><rect pathLength="1" x="2" y="4" width="20" height="16" rx="2"/><path pathLength="1" d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
 <symbol id="seek" viewBox="0 0 24 24"><circle pathLength="1" cx="11" cy="11" r="8"/><path pathLength="1" d="m21 21-4.3-4.3M13.5 8.5l-5 5M8.5 8.5l5 5"/></symbol>
 </svg>
 <header class="top"><nav aria-label="Main">
   <a href="#home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--ink)"/><path d="M8 11h16v11H8zM8 12l8 6 8-6" fill="none" stroke="var(--bg)" stroke-width="1.8" stroke-linejoin="round"/></svg>SecureComm</a>
-  <div id="links"><a href="#files">Files</a><a href="#matters">Matters</a><a href="#guests">Guest links</a><a href="#audit">Audit trail</a><a href="#security">Security</a><a href="#faq">Questions</a><a class="sm" href="#demo">Book a demo</a></div>
-  <button id="menu" class="ghost" aria-expanded="false" aria-controls="links">Menu</button>
+  <div id="links"><a href="#files"><svg class="ic" aria-hidden="true"><use href="#file"/></svg>Files</a><a href="#matters"><svg class="ic" aria-hidden="true"><use href="#case"/></svg>Matters</a><a href="#guests"><svg class="ic" aria-hidden="true"><use href="#link"/></svg>Guest links</a><a href="#audit"><svg class="ic" aria-hidden="true"><use href="#clip"/></svg>Audit trail</a><a href="#security"><svg class="ic" aria-hidden="true"><use href="#shield"/></svg>Security</a><a href="#faq"><svg class="ic" aria-hidden="true"><use href="#ask"/></svg>Questions</a><a class="sm" href="#demo">Book a demo</a></div>
+  <button id="menu" class="ghost" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16"/><path d="M4 16h16"/></svg></button>
   <a class="btn black" href="#demo">Book a demo</a>
 </nav></header>
 <div class="band soft hero" id="home"><div class="in">
@@ -305,6 +336,7 @@ details[open] p{animation:fade .3s ease-out}
   <div class="txt"><p>We'll walk through rooms, view-only files, legal hold and the audit trail with your team.</p><a class="btn white" href="mailto:demo@example.com?subject=SecureComm%20demo">Email demo@example.com</a></div>
 </div></section>
 </main>
+<div id="dock"><a class="btn black" href="#demo">Book a demo</a></div>
 <footer><div class="in"><b>SecureComm</b><span>Clients, people, files and contact details on this page are sample data.</span></div></footer>
 
 <script>
@@ -332,13 +364,13 @@ const log=[
  ['System','Yesterday, 08:00','Nightly backup made','System','Database and file storage']];
 const pic={'File opened':'eye','File shared':'share','Member added':'plus','Guest file received':'inbox','Signed in':'login','Guest link created':'link','Retention cleanup':'trash','Nightly backup made':'clock','Audit log exported':'down','Member removed':'minus','Retention changed':'clock','Account created':'plus','Two-factor device added':'finger','File deleted':'trash'};
 const event=e=>e==='Legal hold placed'?`<span class="ev"><i class="tag"><svg class="gav" aria-hidden="true"><use href="#gavel"/></svg>${e}</i></span>`:`<span class="ev"><svg class="ic" aria-hidden="true"><use href="#${pic[e]}"/></svg>${e}</span>`;
-$('log').innerHTML=log.map(r=>`<tr data-k="${r[0]}"><td>${r[1]}</td><td>${event(r[2])}</td><td>${r[3]}</td><td>${r[4]}</td></tr>`).join('');
+$('log').innerHTML=log.map(r=>`<tr data-k="${r[0]}"><td>${r[1]}</td><td>${event(r[2])}</td><td>${r[3]}</td><td>${r[4].replace('# ','#&nbsp;')}</td></tr>`).join('');
 const chips=(id,all,on,pick)=>{$(id).innerHTML=all.map(x=>`<button aria-pressed="${x===on}">${x}</button>`).join('');
   for(const b of $(id).children)b.onclick=()=>{for(const o of $(id).children)o.setAttribute('aria-pressed',o===b);pick(b.textContent)}};
-let kind='All',full=false;
-const show=()=>{let n=0,m=0;for(const r of $('log').rows){const fit=kind==='All'||r.dataset.k===kind;m+=fit;r.hidden=!fit||(!full&&m>8);n+=!r.hidden}
-  $('shown').textContent=`Showing ${n} of ${log.length} events`;$('all').hidden=m<=8;$('all').textContent=full?'Show fewer':`Show all ${m} events`;$('all').setAttribute('aria-expanded',full)};
-chips('kinds',['All','Files','People','Admin','System'],'All',k=>{kind=k;show()});$('all').onclick=()=>{full=!full;show()};show();
+let kind='All',full=false;const phone=matchMedia('(max-width:680px)'),few=()=>phone.matches?5:8;
+const show=()=>{let n=0,m=0;for(const r of $('log').rows){const fit=kind==='All'||r.dataset.k===kind;m+=fit;r.hidden=!fit||(!full&&m>few());n+=!r.hidden}
+  $('shown').textContent=`Showing ${n} of ${log.length} events`;$('all').hidden=m<=few();$('all').textContent=full?'Show fewer':`Show all ${m} events`;$('all').setAttribute('aria-expanded',full)};
+chips('kinds',['All','Files','People','Admin','System'],'All',k=>{kind=k;show()});$('all').onclick=()=>{full=!full;show()};phone.addEventListener('change',show);show();
 for(const b of document.querySelectorAll('.r')){
   const t=b.textContent,set=on=>{b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',on?'Blacked out detail':'Black out '+t)};
   set(b.getAttribute('aria-pressed')==='true');
@@ -363,10 +395,11 @@ $('less').onclick=()=>{custom=Math.max(7,custom-7);draw()};$('more').onclick=()=
 $('hold').onclick=()=>{held=!held;draw()};
 $('del').onclick=()=>{if(gone){gone=false;held=true;draw();return}if(held){draw('Delete failed. This matter is under legal hold and nothing in it can be deleted.');return}gone=true;draw()};
 draw();
-const links=[...$('links').children],open=on=>{$('links').classList.toggle('open',on);$('menu').setAttribute('aria-expanded',on)};
+const links=[...$('links').children],open=on=>{$('links').classList.toggle('open',on);$('menu').setAttribute('aria-expanded',on);document.documentElement.classList.toggle('held',on)};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&$('links').classList.contains('open')){open(false);$('menu').focus()}});matchMedia('(max-width:1020px)').addEventListener('change',()=>open(false));
 $('menu').onclick=()=>open($('menu').getAttribute('aria-expanded')!=='true');
 for(const a of links)a.addEventListener('click',()=>open(false));
-const mark=()=>{let now='';for(const s of document.querySelectorAll('main>section'))if(s.getBoundingClientRect().top<140)now=s.id;for(const a of links)a.hash==='#'+now?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')};
+const mark=()=>{$('dock').classList.toggle('up',$('home').getBoundingClientRect().bottom<80&&$('demo').getBoundingClientRect().top>innerHeight);let now='';for(const s of document.querySelectorAll('main>section'))if(s.getBoundingClientRect().top<140)now=s.id;for(const a of links)a.hash==='#'+now?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')};
 addEventListener('scroll',mark,{passive:true});mark();
 if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
   // Hero: each message travels as scrambled text, then unlocks for its reader.
