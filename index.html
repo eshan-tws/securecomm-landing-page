@@ -3,8 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SecureComm landing page</title>
-<meta name="claude:search" content="Product landing page for SecureComm, an encrypted messaging and file sharing app for firms that handle confidential client matters. It stresses that client data stays on the server and is never stored on phones or laptops. Visitors read the features, try demos of viewing a file without saving it, redaction, message retention and legal hold, filter a sample audit trail, and find how to book a demo. Off-white and near-black, with serif headlines and a mock-up of the app. Also a marketing site or product homepage.">
+<title>SecureComm: Private Messaging and File Sharing for Client Work</title>
+<meta name="description" content="Encrypted messaging and file sharing for confidential client matters. Files stay on your server, not on phones, with view-only access, legal hold and an audit trail.">
+<link rel="canonical" href="https://eshan-tws.github.io/securecomm-landing-page/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="SecureComm">
+<meta property="og:title" content="SecureComm: private messaging and file sharing for client work">
+<meta property="og:description" content="Client data stays on your server, never on the device. Encrypted messages, view-only files, legal hold and an audit trail.">
+<meta property="og:url" content="https://eshan-tws.github.io/securecomm-landing-page/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SecureComm","applicationCategory":"BusinessApplication","operatingSystem":"Web browser","url":"https://eshan-tws.github.io/securecomm-landing-page/","description":"Encrypted messaging and file sharing for confidential client matters. Files stay on the server, with view-only access, legal hold and an audit trail."}</script>
+<meta name="claude:search" content="Product landing page for SecureComm, an encrypted messaging and file sharing app for firms that handle confidential client matters. A scroll-driven story follows one contract from the client to the audit record. It stresses that client data stays on the server and is never stored on phones or laptops. Visitors read the features, try demos of viewing a file without saving it, redaction, message retention and legal hold, filter a sample audit trail, and find how to book a demo. Off-white and near-black, with serif headlines and a mock-up of the app. Also a marketing site or product homepage.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
 <style>
 :root{color-scheme:only light;--bg:#fbfaf8;--soft:#f5f4f2;--ink:#1e1d1b;--dim:#5f5d58;--line:#dddbd5;--deep:#1e1d1b;--blue:#3c6092;--hold:#80590f;--holdbg:#f3efe3}
@@ -131,6 +138,30 @@ details[open] p{animation:fade .3s ease-out}
 .try{display:flex;align-items:center;gap:16px;margin-top:22px;min-height:50px}.try button{flex:none}.try span{color:#d6d3cc;font-size:16px;line-height:1.4}#data .txt p{color:#d6d3cc}#data .cards{margin-top:48px}.fine{max-width:none;margin-top:20px;font-size:15px;color:#d6d3cc}
 @media screen and (prefers-reduced-motion:no-preference){.on .wire i{animation:send .7s ease-in-out}}
 @keyframes send{0%{left:0;opacity:1}90%{opacity:1}100%{left:calc(100% - 12px);opacity:0}}
+#prog{position:absolute;left:0;right:0;bottom:-2px;height:3px;background:var(--blue);transform:scaleX(0);transform-origin:0 0}
+.lit span{opacity:var(--o,1)}
+/* Story: a plain list by default, a pinned scene when .live */
+.stage{padding:clamp(48px,7vw,96px) max(5vw,16px)}.beats{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:28px}.beats li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:4px 16px}.beats .ic{width:26px;height:26px;grid-row:1/3}.beats h3{margin:0}.beats p{grid-column:2}.scene,.ticks{display:none}
+.live{height:660vh}.live .stage{position:sticky;top:70px;height:calc(100vh - 70px);height:calc(100svh - 70px);padding-block:0;overflow:hidden}
+.live .in{height:100%;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:center}
+.live h2{font:600 18px/1.3 "Hanken Grotesk",system-ui,sans-serif;letter-spacing:0;opacity:.75}
+.live .beats{position:relative;display:block;height:260px;margin-top:20px}.live .beats li{position:absolute;inset:0;display:block;opacity:0}.live .beats li:first-child{opacity:1}.live .beats .ic{display:none}
+.live .beats h3{font:400 clamp(34px,3.9vw,50px)/1.06 Newsreader,Georgia,serif;letter-spacing:-.015em;text-wrap:balance;margin-bottom:16px}.live .beats p{font-size:19px;max-width:40ch}
+.live .ticks{display:flex;gap:6px;max-width:300px}.ticks i{flex:1;height:3px;border-radius:2px;background:linear-gradient(currentColor,currentColor) 0 0/calc(var(--f,0)*100%) 100% no-repeat,#8a877f66}
+.live .scene{display:block;position:relative;height:min(76%,560px);color:#1e1d1b}
+.scene>*{position:absolute;will-change:transform,opacity}
+.pill{left:50%;top:3%;display:flex;align-items:center;gap:8px;background:#eae9e5;border-radius:6px;padding:8px 14px;font-size:15px;font-weight:500;white-space:nowrap;translate:-50% 0}
+.paper{--w:220px;width:var(--w);height:calc(var(--w)*1.24);left:calc(50% - var(--w)/2);top:calc(50% - var(--w)*.62);background:#fff;border-radius:8px;box-shadow:0 0 0 1px #dddbd5,0 24px 50px #00000026;padding:20px;transform-origin:50% 50%}
+.paper b{display:block;font-size:14px;margin-bottom:16px;overflow-wrap:anywhere}.paper p{font:17px/1.9 Newsreader,Georgia,serif;white-space:nowrap;overflow:hidden}.seal{position:absolute;right:-16px;bottom:-16px;width:52px;height:52px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center}
+.vault{left:0;top:4%;width:50%;height:58%;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;opacity:0}.vault .lab{font-size:16px}.vault .ic{width:20px;height:20px}.vault small{color:var(--dim);font-size:14px}.slot{flex:1;margin:12px 0;border:1.5px dashed #c9c6be;border-radius:8px}
+.vault .tag{position:absolute;right:-14px;top:-14px;font-size:15px;padding:6px 12px;opacity:0;transform-origin:50% 50%}
+.beam{left:50%;top:33%;width:14%;height:2px;background:repeating-linear-gradient(90deg,#8a877f 0 6px,#0000 6px 12px);clip-path:inset(0 100% 0 0)}
+.scene .ph{right:0;top:0;width:36%;height:64%;opacity:0}.scene .none,.scene .sheet{transition:none}.scene .sheet{opacity:0;transform:none}.scene .sheet span{top:54%}
+.record{left:0;right:0;bottom:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px 18px;opacity:0}.record>div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0;font-size:16px}.record>div+div{border-top:1px solid var(--line)}.record small{color:var(--dim);font-size:14px}
+@media(max-width:960px){.live .in{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:16px;padding-block:28px 24px;max-width:560px}.live .beats{height:184px;margin-top:10px}.live .beats h3{font-size:clamp(28px,8vw,40px);margin-bottom:10px}.live .beats p{font-size:16px}.live .scene{height:100%;max-height:460px}.live h2{font-size:16px}}
+@media screen and (prefers-reduced-motion:no-preference){.doc.came{animation-name:left;animation-duration:.8s}.matter.came{animation-name:right;animation-duration:.8s}}
+@keyframes left{from{opacity:0;transform:translateX(-56px) rotate(-1.5deg)}}
+@keyframes right{from{opacity:0;transform:translateX(56px)}}
 /* Phones */
 @media(max-width:960px){.flip .txt{order:-1}}
 @media(max-width:680px){
@@ -153,7 +184,7 @@ h1{font-size:clamp(33px,10.4vw,42px)}h2{font-size:clamp(29px,8.3vw,34px);line-he
 #all{width:100%;justify-content:center;min-height:50px}
 .steps{grid-template-columns:minmax(0,1fr);gap:0;margin-top:24px}.steps li,.steps li:last-child{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 16px;background:none;color:inherit;padding:0 0 28px}.steps li:last-child{padding:0}.steps li:last-child p,.steps p{color:var(--dim);font-size:15px}
 .steps .step{grid-row:1/3;width:44px;height:44px;padding:12px;margin:0;border-radius:50%;background:var(--ink);color:var(--bg);z-index:1}.steps li:not(:last-child)::before{content:"";position:absolute;left:21px;top:44px;bottom:0;width:2px;background:var(--line)}.steps h3{margin:0;padding-top:2px}.steps h3,.steps p{grid-column:2}
-.flow{grid-template-columns:minmax(0,1fr) 22px 148px}.srv{padding:16px 14px}.srv li{padding:9px 8px;margin:0 -8px;gap:10px;font-size:15px}.ph{height:270px;border-width:6px;border-radius:22px}.sheet{padding:14px 10px}.sheet span{left:10px;top:160px}.sheet small{left:10px}.try{display:grid;gap:10px;min-height:0}.try button{justify-content:center;min-height:50px}.try span{min-height:46px;font-size:15px}#data .cards{margin-top:28px}#faq .two{gap:16px}summary{display:flex;justify-content:space-between;align-items:center;gap:16px;list-style:none;font-size:17px;line-height:1.35}summary::-webkit-details-marker{display:none}summary::after{content:"";flex:none;width:9px;height:9px;margin:-4px 5px 0 0;border:solid var(--dim);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s}details[open] summary::after{transform:translateY(4px) rotate(225deg)}
+.live .stage{top:65px;height:calc(100vh - 65px);height:calc(100svh - 65px)}.paper{--w:158px;padding:14px 12px}.paper b{font-size:13px;margin-bottom:8px}.paper p{font-size:13px;letter-spacing:-.01em}.live .beats{height:166px}.seal{width:42px;height:42px;right:-12px;bottom:-12px}.vault{padding:12px;width:52%;height:min(58%,calc(96% - 138px))}.vault .tag{right:-8px;font-size:14px;padding:5px 9px}.vault .lab{font-size:15px}.slot{margin:8px 0}.scene .ph{height:min(62%,calc(100% - 138px));border-width:5px;border-radius:18px}.scene .none b{font-size:14px;line-height:1.3}.scene .sheet i{margin-top:9px}.record{padding:2px 14px}.record>div{padding:8px 0;font-size:15px}.flow{grid-template-columns:minmax(0,1fr) 22px 148px}.srv{padding:16px 14px}.srv li{padding:9px 8px;margin:0 -8px;gap:10px;font-size:15px}.ph{height:270px;border-width:6px;border-radius:22px}.sheet{padding:14px 10px}.sheet span{left:10px;top:160px}.sheet small{left:10px}.try{display:grid;gap:10px;min-height:0}.try button{justify-content:center;min-height:50px}.try span{min-height:46px;font-size:15px}#data .cards{margin-top:28px}#faq .two{gap:16px}summary{display:flex;justify-content:space-between;align-items:center;gap:16px;list-style:none;font-size:17px;line-height:1.35}summary::-webkit-details-marker{display:none}summary::after{content:"";flex:none;width:9px;height:9px;margin:-4px 5px 0 0;border:solid var(--dim);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s}details[open] summary::after{transform:translateY(4px) rotate(225deg)}
 #demo .btn{width:100%;justify-content:center;min-height:50px}#demo .two{gap:20px}
 #dock{display:block;position:fixed;inset:auto 0 0;z-index:9;padding:10px max(5vw,16px) calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility .3s}#dock.up{transform:none;visibility:visible}#dock .btn{width:100%;justify-content:center;min-height:50px}
 }
@@ -198,13 +229,13 @@ h1{font-size:clamp(33px,10.4vw,42px)}h2{font-size:clamp(29px,8.3vw,34px);line-he
   <div id="links"><a href="#data"><svg class="ic" aria-hidden="true"><use href="#server"/></svg>Your data</a><a href="#files"><svg class="ic" aria-hidden="true"><use href="#file"/></svg>Files</a><a href="#matters"><svg class="ic" aria-hidden="true"><use href="#case"/></svg>Matters</a><a href="#guests"><svg class="ic" aria-hidden="true"><use href="#link"/></svg>Guest links</a><a href="#audit"><svg class="ic" aria-hidden="true"><use href="#clip"/></svg>Audit trail</a><a href="#security"><svg class="ic" aria-hidden="true"><use href="#shield"/></svg>Security</a><a href="#faq"><svg class="ic" aria-hidden="true"><use href="#ask"/></svg>Questions</a><a class="sm" href="#demo">Book a demo</a></div>
   <button id="menu" class="ghost" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16"/><path d="M4 16h16"/></svg></button>
   <a class="btn black" href="#demo">Book a demo</a>
-</nav></header>
+</nav><i id="prog" aria-hidden="true"></i></header>
 <div class="band soft hero" id="home"><div class="in">
   <div class="two">
     <div class="txt">
       <h1 aria-label="Client work, encrypted before it leaves this device.">Client work, <span id="enc">encrypted</span> before it leaves this device.</h1>
       <p>Private messaging and file sharing for confidential client matters. Everything stays on your server. No messages or files are stored on the phones and laptops that open them.</p>
-      <div class="cta"><a class="btn black" href="#demo">Book a demo</a><a class="btn ghost" href="#files">Try the live demo</a></div>
+      <div class="cta"><a class="btn black" href="#demo">Book a demo</a><a class="btn ghost" href="#story">See how it works</a></div>
     </div>
     <div class="app" role="img" aria-label="SecureComm app showing an encrypted matter room with messages and a view-only contract">
       <div class="bar"><b>SecureComm</b><span class="lab"><svg class="ic" aria-hidden="true"><use href="#lock"/></svg>Encrypted</span><span class="lab"><svg class="ic" aria-hidden="true"><use href="#clip"/></svg>Audit</span></div>
@@ -232,6 +263,29 @@ h1{font-size:clamp(33px,10.4vw,42px)}h2{font-size:clamp(29px,8.3vw,34px);line-he
     <div><span class="tile"><svg class="ic" data-go="look" aria-hidden="true"><use href="#seek"/></svg></span><h3>Proof is missing</h3><p class="dim">When a client asks who opened a file, and when, there is no reliable answer.</p></div>
   </div>
 </div></section>
+
+<section id="story"><div class="stage"><div class="in">
+  <div class="tell">
+    <h2>Follow one contract</h2>
+    <ol class="beats">
+      <li><svg class="ic" aria-hidden="true"><use href="#link"/></svg><h3>A client sends you a contract</h3><p>They open your guest link and add the file. No account, no email attachment.</p></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#lock"/></svg><h3>It is encrypted before it leaves them</h3><p>The file is scrambled on the client's own device. Nobody in between can read it.</p></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#server"/></svg><h3>It is stored on your server</h3><p>One encrypted copy, in the right matter, under your control.</p></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#phone"/></svg><h3>Your team reads it. The phone keeps nothing.</h3><p>It opens on screen, view only. When it closes, no file is left on the device.</p></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#clip"/></svg><h3>Every step goes on the record</h3><p>Who opened it, and when, is written to the audit trail for you to check.</p></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#gavel"/></svg><h3>A dispute starts. Nothing can be deleted.</h3><p>Put the matter on legal hold and every message and file in it is kept.</p></li>
+    </ol>
+    <div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <span class="pill"><svg class="ic" aria-hidden="true"><use href="#link"/></svg>Guest link, closes in 24 hours</span>
+    <div class="vault"><b class="lab"><svg class="ic" aria-hidden="true"><use href="#server"/></svg>Your server</b><div class="slot"></div><small>Stored encrypted</small><i class="tag"><svg class="gav"><use href="#gavel"/></svg>Legal hold</i></div>
+    <div class="beam"></div>
+    <div class="ph"><div class="scr"><div class="none"><svg class="ic" aria-hidden="true"><use href="#phone"/></svg><b>Nothing stored</b></div><div class="sheet"><b>supply-agreement.pdf</b><i></i><i></i><i></i><i></i><i></i><span>Meera Shah<br>10:42 UTC</span><small>View only</small></div></div></div>
+    <div class="paper"><b>supply-agreement.pdf</b><p>Supply agreement</p><p>between Halden Foods</p><p>and the Supplier.</p><p>Clause 14: delivery</p><p>within 30 days.</p><span class="seal"><svg class="ic" aria-hidden="true"><use href="#lock"/></svg></span></div>
+    <div class="record"><div><span class="ev"><svg class="ic" aria-hidden="true"><use href="#inbox"/></svg>Guest file received</span><small>10:18</small></div><div><span class="ev"><svg class="ic" aria-hidden="true"><use href="#eye"/></svg>Opened by Meera Shah</span><small>10:42</small></div><div><span class="ev"><svg class="ic"><use href="#gavel"/></svg>Legal hold placed</span><small>10:55</small></div></div>
+  </div>
+</div></div></section>
 
 <section class="band deep" id="data"><div class="in">
   <div class="two">
@@ -441,8 +495,50 @@ const links=[...$('links').children],open=on=>{$('links').classList.toggle('open
 addEventListener('keydown',e=>{if(e.key==='Escape'&&$('links').classList.contains('open')){open(false);$('menu').focus()}});matchMedia('(max-width:1140px)').addEventListener('change',()=>open(false));
 $('menu').onclick=()=>open($('menu').getAttribute('aria-expanded')!=='true');
 for(const a of links)a.addEventListener('click',()=>open(false));
-const mark=()=>{$('dock').classList.toggle('up',$('home').getBoundingClientRect().bottom<80&&$('demo').getBoundingClientRect().top>innerHeight);let now='';for(const s of document.querySelectorAll('main>section'))if(s.getBoundingClientRect().top<140)now=s.id;for(const a of links)a.hash==='#'+now?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')};
+const mark=()=>{const st=$('story').getBoundingClientRect();$('dock').classList.toggle('up',!(st.top<innerHeight*.5&&st.bottom>innerHeight*.6)&&$('home').getBoundingClientRect().bottom<80&&$('demo').getBoundingClientRect().top>innerHeight);let now='';for(const s of document.querySelectorAll('main>section'))if(s.getBoundingClientRect().top<140)now=s.id;for(const a of links)a.hash==='#'+now?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')};
 addEventListener('scroll',mark,{passive:true});mark();
+// Scroll story: everything below follows the scroll position, forwards and backwards.
+{
+  const S=$('story'),q=(s,r=S)=>r.querySelector(s),all=(s,r=S)=>[...r.querySelectorAll(s)];
+  const calm=matchMedia('(prefers-reduced-motion:reduce)'),low=matchMedia('(max-height:599px)');
+  const clamp=x=>Math.min(1,Math.max(0,x)),ease=x=>x*x*(3-2*x),go=(t,a,b)=>ease(clamp((t-a)/(b-a))),mix=(a,b,k)=>a+(b-a)*k;
+  const stage=q('.stage'),beats=all('.beats li'),ticks=all('.ticks i'),paper=q('.paper'),lines=all('.paper p'),words=lines.map(l=>l.textContent),slot=q('.slot'),vault=q('.vault'),phone=q('.scene .ph'),sheet=q('.scene .sheet'),none=q('.scene .none'),rec=q('.record'),rows=all('.record>div'),tag=q('.vault .tag');
+  const heads=[...document.querySelectorAll('main h2')].filter(h=>!S.contains(h)),bands=[$('guests'),$('demo')],hero=q('.two',$('home'));
+  for(const h of heads){h.classList.add('lit');h.innerHTML=h.textContent.split(' ').map(w=>`<span>${w}</span>`).join(' ')}
+  let to={x:0,y:0,s:1};
+  const measure=()=>{S.classList.toggle('live',!calm.matches&&!low.matches);
+    if(S.classList.contains('live')){const h=slot.offsetHeight*.84,s=Math.min(h/paper.offsetHeight,slot.offsetWidth*.8/paper.offsetWidth);to={s,x:vault.offsetLeft+slot.offsetLeft+slot.offsetWidth/2-paper.offsetLeft-paper.offsetWidth/2,y:vault.offsetTop+slot.offsetTop+slot.offsetHeight/2-paper.offsetTop-paper.offsetHeight/2}}
+    else{stage.style.cssText='';for(const b of beats)b.style.cssText=''}
+    draw()};
+  const scene=t=>{
+    const dark=go(t,.55,.95)*(1-go(t,3.42,3.8)),c=[[251,30],[250,29],[248,27]].map(([a,b])=>Math.round(mix(a,b,dark)));
+    stage.style.background=`rgb(${c})`;stage.style.color=dark>.5?'#fbfaf8':'#1e1d1b';
+    beats.forEach((b,i)=>{const o=(i?go(t,i-.42,i-.12):1)*(i<5?1-go(t,i+.36,i+.58):1);b.style.opacity=o;b.style.transform=`translateY(${(i>t?1:-1)*(1-o)*28}px)`});
+    ticks.forEach((k,i)=>k.style.setProperty('--f',i?clamp(t-i+1):1));
+    q('.pill').style.opacity=1-go(t,.4,.7);
+    const code=clamp((t-.65)/.6);lines.forEach((l,n)=>{l.textContent=[...words[n]].map((ch,i)=>ch===' '||(i+n*3)/34>=code?ch:'a8x2q7k4z9n3v6e5'[(i*7+n*5+Math.floor(code*9))%16]).join('')});
+    q('.seal').style.transform=`scale(${go(t,.95,1.25)})`;
+    const into=go(t,1.5,2.05);paper.style.transform=`translate(${to.x*into}px,${to.y*into}px) scale(${mix(1,to.s,into)}) rotate(${mix(-3,0,go(t,0,.8))}deg)`;
+    const v=go(t,1.4,1.85);vault.style.opacity=v;vault.style.transform=`translateY(${(1-v)*60}px)`;
+    const f=go(t,2.45,2.85);phone.style.opacity=f;phone.style.transform=`translateX(${(1-f)*80}px)`;
+    q('.beam').style.clipPath=`inset(0 ${100-100*go(t,2.75,2.95)}% 0 0)`;
+    const see=go(t,2.9,3.1)*(1-go(t,3.35,3.6));sheet.style.opacity=see;none.style.opacity=1-see;
+    const r=go(t,3.6,3.95);rec.style.opacity=r;rec.style.transform=`translateY(${(1-r)*50}px)`;
+    rows.forEach((d,i)=>{const o=go(t,[3.75,3.95,4.75][i],[3.95,4.2,4.95][i]);d.style.opacity=o;d.style.transform=`translateX(${(1-o)*-16}px)`});
+    const h=go(t,4.5,4.8);tag.style.opacity=h;tag.style.transform=`scale(${mix(1.9,1,h)}) rotate(${mix(-14,0,h)}deg)`;vault.style.boxShadow=`0 0 0 ${3*h}px #c79a3b`;
+  };
+  let due=false;
+  const draw=()=>{due=false;const vh=innerHeight,end=document.documentElement.scrollHeight-vh,left=end-scrollY;
+    $('prog').style.transform=`scaleX(${calm.matches?0:clamp(scrollY/end)})`;
+    if(calm.matches){for(const h of heads)for(const w of h.children)w.style.removeProperty('--o');for(const b of bands)b.style.clipPath='';hero.style.cssText='';return}
+    const out=clamp(scrollY/(vh*.9));hero.style.transform=`translateY(${out*70}px)`;hero.style.opacity=1-out*.6;
+    if(S.classList.contains('live')){const b=S.getBoundingClientRect(),span=b.height-stage.offsetHeight;if(b.top<vh&&b.bottom>-vh)scene(Math.min(5,Math.max(0,clamp((stage.offsetTop>0||b.top<70?70-b.top:0)/span)*5.5-.15)))}
+    for(const h of heads){const y=h.getBoundingClientRect().top,k=clamp(Math.max((vh*.95-y)/(vh*.3),1-left/(vh*.12))),n=h.children.length;[...h.children].forEach((w,i)=>w.style.setProperty('--o',mix(.15,1,clamp(k*(n+2)-i)/1)))}
+    for(const b of bands){const k=ease(clamp((vh-b.getBoundingClientRect().top)/Math.min(vh*.6,b.offsetHeight)));b.style.clipPath=k<1?`inset(0 ${(1-k)*6}% round ${(1-k)*28}px)`:''}
+  };
+  const ask=()=>{if(!due){due=true;requestAnimationFrame(draw)}};
+  addEventListener('scroll',ask,{passive:true});addEventListener('resize',measure);calm.addEventListener('change',measure);low.addEventListener('change',measure);document.fonts?.ready.then(measure);measure();
+}
 if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
   // Hero: each message travels as scrambled text, then unlocks for its reader.
   const app=document.querySelector('.hero .app'),[first,file,mine,last]=app.querySelectorAll('.msg'),bar=app.querySelector('.type'),[field,send]=bar.children,lock=app.querySelector('.bar .lab'),holdTag=app.querySelector('.side .tag');
